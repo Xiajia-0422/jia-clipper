@@ -1,4 +1,4 @@
-# Jia clipper
+﻿# Jia clipper
 
 Jia clipper 是一款面向中文知识工作流的 Chrome / Edge 浏览器扩展，用来把网页内容精准剪藏成 Markdown，并保存到你的 **Obsidian 仓库**。
 
@@ -187,4 +187,7 @@ public/icon/         扩展图标
 
 ## 许可
 
-Jia clipper 是用于王小佳知识库的个人定制网页剪藏工作流；代码许可与原始版权说明见 LICENSE。
+本项目基于 MIT License 开源。你可以自由使用、复制、修改、分发和二次开发，但需要保留 LICENSE 中的版权与许可声明。
+
+本项目使用的第三方开源依赖遵循其各自许可证。
+

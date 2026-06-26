@@ -3,6 +3,7 @@
   "displayName": "Jia clipper",
   "description": "Jia clipper —— 把网页和视频资料保存到王小佳知识库",
   "version": "3.0.0",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "wxt",
